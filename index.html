@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Blue Radar</title>
+<meta name="description" content="Deep Blue Radar — research-driven insights on banking business continuity and operational resilience, published as articles, podcast episodes, and YouTube videos.">
+<style>
+  :root{
+    --navy:#0b2440; --navy-2:#123a63; --ink:#1b2733; --muted:#5a6b7c;
+    --bg:#f6f8fb; --card:#ffffff; --line:#e3e9f1; --red:#ff0000; --accent:#1f6fb2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.65}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  header{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:72px 0 64px}
+  header .kicker{letter-spacing:.18em;text-transform:uppercase;font-size:12px;opacity:.75;margin-bottom:14px}
+  header h1{font-size:44px;font-weight:800;letter-spacing:-.5px}
+  header p.tag{font-size:19px;max-width:600px;margin-top:16px;opacity:.92}
+  main{padding:56px 0 24px}
+  h2{font-size:22px;margin:40px 0 12px;color:var(--navy)}
+  p{margin:10px 0;color:var(--ink)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .card h3{font-size:17px;margin-bottom:8px;color:var(--navy);display:flex;align-items:center;gap:9px}
+  .card p{font-size:14.5px;color:var(--muted)}
+  .card .go{display:inline-block;margin-top:12px;font-size:14px;font-weight:600}
+  .yt-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+            border-radius:999px;padding:8px 16px;margin-top:20px;font-weight:600;font-size:14.5px;color:var(--ink)}
+  svg.yt{width:26px;height:18px;flex:none}
+  footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0 40px;font-size:14px;color:var(--muted)}
+  footer nav{margin-bottom:10px}
+  footer nav a{margin-right:18px;font-weight:600}
+  @media (max-width:560px){header h1{font-size:32px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">Banking continuity · Operational resilience</div>
+    <h1>Deep Blue Radar</h1>
+    <p class="tag">Research-driven insights on business continuity and operational resilience in
+    banking — distilled from expert interviews into articles, podcast episodes, and videos.</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h2>What we publish</h2>
+    <p>Deep Blue Radar turns in-depth interviews with banking-continuity practitioners into a
+    ledger of working hypotheses about operational resilience, and publishes the findings as
+    short written pieces, podcast episodes, and video content. Everything published is a working
+    hypothesis under ongoing research — not settled fact.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>🎙 Podcast &amp; RSS</h3>
+        <p>Episodes on business continuity in banking, available as a podcast feed.</p>
+        <a class="go" href="https://rss.com/podcasts/business-continuity/">Listen on RSS.com →</a>
+      </div>
+      <div class="card">
+        <h3>
+          <svg class="yt" viewBox="0 0 28 20" aria-label="YouTube">
+            <path fill="#FF0000" d="M27.4 3.1a3.5 3.5 0 0 0-2.46-2.48C22.77 0 14 0 14 0S5.23 0 3.06.62A3.5 3.5 0 0 0 .6 3.1 36.6 36.6 0 0 0 0 10a36.6 36.6 0 0 0 .6 6.9 3.5 3.5 0 0 0 2.46 2.48C5.23 20 14 20 14 20s8.77 0 10.94-.62a3.5 3.5 0 0 0 2.46-2.48A36.6 36.6 0 0 0 28 10a36.6 36.6 0 0 0-.6-6.9z"/>
+            <path fill="#FFFFFF" d="M11.2 14.3V5.7L18.5 10l-7.3 4.3z"/>
+          </svg>
+          YouTube
+        </h3>
+        <p>Short videos summarising each pattern are published to our YouTube channel.</p>
+        <a class="go" href="https://www.youtube.com/">Watch on YouTube →</a>
+      </div>
+      <div class="card">
+        <h3>✍️ Articles</h3>
+        <p>Long-form notes and LinkedIn posts on what makes banking operations resilient.</p>
+        <a class="go" href="https://rss.com/podcasts/business-continuity/">Follow the feed →</a>
+      </div>
+    </div>
+
+    <h2>How videos reach YouTube</h2>
+    <p>Our publishing tool uses <strong>YouTube API Services</strong> to upload our own videos to
+    our own YouTube channel. It is operated solely by the channel owner; it does not access any
+    other user's data. Details are in our <a href="privacy.html">Privacy Policy</a>.</p>
+    <span class="yt-badge">
+      <svg class="yt" viewBox="0 0 28 20" aria-hidden="true">
+        <path fill="#FF0000" d="M27.4 3.1a3.5 3.5 0 0 0-2.46-2.48C22.77 0 14 0 14 0S5.23 0 3.06.62A3.5 3.5 0 0 0 .6 3.1 36.6 36.6 0 0 0 0 10a36.6 36.6 0 0 0 .6 6.9 3.5 3.5 0 0 0 2.46 2.48C5.23 20 14 20 14 20s8.77 0 10.94-.62a3.5 3.5 0 0 0 2.46-2.48A36.6 36.6 0 0 0 28 10a36.6 36.6 0 0 0-.6-6.9z"/>
+        <path fill="#FFFFFF" d="M11.2 14.3V5.7L18.5 10l-7.3 4.3z"/>
+      </svg>
+      Publishes to YouTube
+    </span>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="https://rss.com/podcasts/business-continuity/">Podcast</a>
+    </nav>
+    <div>© 2026 Deep Blue Radar · Contact: <a href="mailto:mtaheri137880@gmail.com">mtaheri137880@gmail.com</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
